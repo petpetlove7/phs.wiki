@@ -1,2 +1,1 @@
-{{Note|이것은 참고 사항입니다.}}
-{{Warning|이것은 경고 사항입니다.}}
+https://docs.github.com/ko/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
